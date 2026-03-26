@@ -1,0 +1,12 @@
+<template>
+    <lightning-card variant="Narrow" title="Data Import Wizard" icon-name="custom:account">
+     <lightning-file-upload 
+        label="Upload CSV File"
+        name="fileUploader"
+        accept={acceptedFormats}
+        onuploadfinished={handleUploadFinished}
+    >
+    </lightning-file-upload>
+        </lightning-card>
+    
+ </template>
